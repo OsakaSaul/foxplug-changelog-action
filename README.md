@@ -1,14 +1,22 @@
 # FoxPlug Changelog and Launch Posts
 
-Every release or push to your main branch becomes a changelog entry and ready-to-post launch updates, waiting in FoxPlug for you to approve.
+**FoxPlug is your startup's chief of staff: it reads your whole stack and tells you what to fix, what to say, and what to skip.**
+
+This GitHub Action is one of the 15 sources FoxPlug reads. Every release or push to your main branch is sent to your FoxPlug project, where it becomes a changelog entry and ready-to-post launch updates, waiting for you to approve.
+
+[Watch the 2-minute video](https://youtu.be/XeH2EG8QBGk) · [See plans](https://foxplug.com/pricing) · [The Action's page](https://foxplug.com/github-action)
 
 A live example: [FoxPlug's own changelog](https://foxplug.com/changelog/foxplug/?utm_source=github_marketplace&utm_medium=readme&utm_campaign=changelog_action), written by FoxPlug from its own commits.
 
-Free for one project.
-
 Which one to use: this action sends each release or push into a FoxPlug project; [FoxPlug update writer](https://github.com/OsakaSaul/foxplug-action "The other FoxPlug action: a weekly update in your repository, no account") writes a weekly update into your repository with no account.
 
-## Set it up
+## What you get back
+
+- **Today brief**: one thing to fix, one to say and one to skip, with where each number came from.
+- **Verdicts**: every win gets one plain label (worth a post, mention it briefly, or skip it) and the reason for it.
+- **Drafts you approve**: a changelog entry and a post for each platform. FoxPlug never posts for you; nothing goes out until you approve it and press send.
+
+## Install in 3 steps
 
 1. **[Get your token](https://foxplug.com/app/?connect=github-action&utm_source=github_marketplace&utm_medium=readme&utm_campaign=changelog_action)**. This opens the GitHub Action row of your FoxPlug project (you sign up or sign in first if you need to). Press **Create a token**. It is shown once.
 2. In your repository, open **Settings → Secrets and variables → Actions → New repository secret**. Name it `FOXPLUG_TOKEN` and paste the token.
