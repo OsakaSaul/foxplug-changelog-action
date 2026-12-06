@@ -37,6 +37,10 @@ What it looks like once you publish (a picture; the live page is linked above):
 
 [![A changelog written by FoxPlug from a repository's commits](docs/example-changelog.png)](https://foxplug.com/changelog/foxplug/?utm_source=github_marketplace&utm_medium=readme&utm_campaign=changelog_action "Open the live example changelog")
 
+## Tell your team in Slack or Discord
+
+The action's one-sentence result is available as `steps.<id>.outputs.message`. [examples/foxplug-then-chat.yml](examples/foxplug-then-chat.yml) posts it, with the run link, to a Slack or Discord webhook (kept in a repository secret). It sends only that sentence and the link, passes the message through an environment variable rather than a shell line, and never fails your build if the chat is down. The script and its tests are in [examples/](examples/).
+
 ## What it does
 
 - **On a release**: sends the release name, notes, tag and link.

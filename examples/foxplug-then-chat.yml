@@ -1,0 +1,21 @@
+# Copy to .github/workflows/foxplug.yml. Needs two repository secrets: FOXPLUG_TOKEN and CHAT_WEBHOOK_URL
+# (a Slack incoming webhook or a Discord webhook). Neither is ever written into this file.
+on: { push: { branches: ['**'] }, release: { types: [published] } }
+jobs:
+  foxplug:
+    runs-on: ubuntu-latest
+    steps:
+      - id: foxplug
+        uses: OsakaSaul/foxplug-changelog-action@v1
+        with: { foxplug-token: "${{ secrets.FOXPLUG_TOKEN }}" }
+      - uses: actions/checkout@v4
+        with:
+          repository: OsakaSaul/foxplug-changelog-action
+          path: .foxplug-examples
+          sparse-checkout: examples
+      - run: node .foxplug-examples/examples/notify-chat.mjs
+        env:
+          MESSAGE: ${{ steps.foxplug.outputs.message }}
+          WEBHOOK_URL: ${{ secrets.CHAT_WEBHOOK_URL }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
