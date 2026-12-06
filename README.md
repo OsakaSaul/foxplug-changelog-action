@@ -63,3 +63,7 @@ Revoke the token in your FoxPlug project at any time; the next run then stops wi
 ## Licence
 
 MIT
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
