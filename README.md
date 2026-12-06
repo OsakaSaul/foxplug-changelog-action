@@ -4,7 +4,7 @@
 
 This GitHub Action is one of the 15 sources FoxPlug reads. Every release or push to your main branch is sent to your FoxPlug project, where it becomes a changelog entry and ready-to-post launch updates, waiting for you to approve.
 
-[Watch the 2-minute video](https://youtu.be/XeH2EG8QBGk) · [See plans](https://foxplug.com/pricing) · [The Action's page](https://foxplug.com/github-action)
+[Watch the 2-minute video](https://youtu.be/XeH2EG8QBGk) · [See plans](https://foxplug.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=foxplug-changelog-action) · [The Action's page](https://foxplug.com/github-action?utm_source=github&utm_medium=readme&utm_campaign=foxplug-changelog-action)
 
 A live example: [FoxPlug's own changelog](https://foxplug.com/changelog/foxplug/?utm_source=github_marketplace&utm_medium=readme&utm_campaign=changelog_action), written by FoxPlug from its own commits.
 
@@ -70,4 +70,4 @@ MIT
 
 ---
 
-Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-changelog-action), [GetFoxChat](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-changelog-action) and [MentionFox](https://mentionfox.com/?utm_source=github&utm_medium=readme&utm_campaign=foxplug-changelog-action). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
